@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xd-dammy.github.io/Damizzy/sitemap.xml
